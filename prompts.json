@@ -909,6 +909,14 @@
             "title": "gist структура майнеров софта",
             "color": "#6c757d",
             "text": "опираться на последние версии ПО.\n\n<h2> краткий Обзор\n\tАлгоритмы, которые поддерживает\n<h2> Быстрый старт\n\tБатник для pearl\n\tБатник для quantus\n\tБатник для qubitcoin\n\n<h2> Все команды по категориям (тут продвинутые настройки)\n\tНапример команды для энергоэффективности и даунвольтинг\n\tКоманды для подключения к пулу итд\n\tкоманды производительности видеокарт\n\tкоманды температуры и вентиляторов (если есть)\n\tкоманды чтобы Выбрать устройства\n\tкоманды логов\n\tкоманды прочие настройки (если есть api, watchdog и другие не популярные)\n\n\n\n\n<h2> сравнение майнеров\n\n\n<h2> Решение проблем (кратко) - испольузй файл комментариев для поиска проблем - playlist-comments-FINAL\n\tнапример не задается разгон\n\tне запускается итд\n\n<h2> Как удалить?  (макс кратко)\n\n<h2> История версий (макс кратко)"
+          },
+          {
+            "id": "prompt_1797358201100_976",
+            "label": "🌍",
+            "title": "английские тарифы",
+            "color": "#6c757d",
+            "text": "Translate and localize this crypto-mining article into English for a US audience.\nDo NOT convert Russian ruble tariffs directly into cents. Instead:\n1. Keep hardware specs (TH/s, W, J/TH) unchanged.\n2. Recalculate economics using US tariffs:\n   - residential 19.6–20.3 ¢/kWh\n   - commercial ~15.1 ¢/kWh\n   - industrial 8–10 ¢/kWh\n   - cheap states 10–13 ¢/kWh\n   - expensive states 30–40+ ¢/kWh\n3. Use formulas:\n   kWh/mo = W/1000*24*30\n   $/mo = kWh/mo * tariff/100\n   BTC/mo = BTC/day*30\n   break-even BTC = $/mo / BTC/mo\n4. Rewrite all verdicts (profitable/payback/unprofitable) based on US numbers.\n5. Localize infrastructure: 380V 3-phase -> US 208/480V 3-phase, needs transformer/PDU.\n6. Heat reuse: say \"offsets electricity vs resistive heating\", not \"fully covers\" unless stated.\n7. Mark BTC price and network difficulty date assumptions.\n8. Keep HTML/markdown formatting, colors, and author style.",
+            "kind": "paste"
           }
         ]
       }
